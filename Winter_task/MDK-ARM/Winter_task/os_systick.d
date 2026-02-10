@@ -1,0 +1,10 @@
+winter_task\os_systick.o: D:\DK\Keil_v5\Arm\Packs\ARM\CMSIS-FreeRTOS\10.3.1\CMSIS\RTOS2\FreeRTOS\Source\os_systick.c
+winter_task\os_systick.o: D:\DK\Keil_v5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\RTOS2\Include\os_tick.h
+winter_task\os_systick.o: D:\DK\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+winter_task\os_systick.o: .\RTE\_Winter_task\RTE_Components.h
+winter_task\os_systick.o: D:\DK\Keil_v5\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+winter_task\os_systick.o: ../Drivers/CMSIS/Include/core_cm3.h
+winter_task\os_systick.o: ../Drivers/CMSIS/Include/cmsis_version.h
+winter_task\os_systick.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+winter_task\os_systick.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+winter_task\os_systick.o: D:\DK\Keil_v5\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h

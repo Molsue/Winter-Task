@@ -1,0 +1,9 @@
+winter_task\system_stm32f10x.o: RTE\Device\STM32F103ZE\system_stm32f10x.c
+winter_task\system_stm32f10x.o: D:\DK\Keil_v5\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+winter_task\system_stm32f10x.o: .\RTE\_Winter_task\RTE_Components.h
+winter_task\system_stm32f10x.o: ../Drivers/CMSIS/Include/core_cm3.h
+winter_task\system_stm32f10x.o: D:\DK\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+winter_task\system_stm32f10x.o: ../Drivers/CMSIS/Include/cmsis_version.h
+winter_task\system_stm32f10x.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+winter_task\system_stm32f10x.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+winter_task\system_stm32f10x.o: D:\DK\Keil_v5\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h

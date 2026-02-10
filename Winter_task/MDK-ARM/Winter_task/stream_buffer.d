@@ -1,0 +1,14 @@
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+winter_task\stream_buffer.o: D:\DK\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+winter_task\stream_buffer.o: D:\DK\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+winter_task\stream_buffer.o: D:\DK\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+winter_task\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+winter_task\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h
